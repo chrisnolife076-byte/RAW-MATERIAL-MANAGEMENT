@@ -1,0 +1,31 @@
+# .gitattributes — standard template for PHP web projects
+# Normalize line endings and let Git detect binary files
+* text=auto
+
+# Ensure shell scripts use LF
+*.sh text eol=lf
+
+# Common text files
+*.php text
+*.phtml text
+*.inc text
+*.css text
+*.js text
+*.html text
+*.json text
+*.md text
+*.xml text
+
+# Common binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.gz binary
+*.mp3 binary
+*.mp4 binary
+
+# End of file
